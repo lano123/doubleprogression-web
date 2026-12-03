@@ -2,7 +2,9 @@
 
 Web appky Double Progression (GitHub Pages, vlastná doména `doubleprogression.eu`).
 
-- `/` – úvodná stránka (zdroj: `~/projects/double-progression-web/stranka/`)
-- `/privacy/` – zásady ochrany súkromia (zdroj: `~/projects/double-progression-web/privacy/`)
+- `/` – úvodná stránka po anglicky, `/sk/` – po slovensky. Zdroj oboch: `~/projects/double-progression-web/stranka-3d/` (od 3. 12. 2026 nový dizajn s 3D, Three.js).
+- Návštevník zo Slovenska alebo Česka (jazyk prehliadača sk/cs alebo časové pásmo Bratislava/Praha) sa z `/` presmeruje na `/sk/`. Ručná voľba jazyka (EN/SK) sa pamätá; `/?lang=en` vždy otvorí anglickú verziu.
+- `/privacy/` – zásady ochrany súkromia. Zdroj: `~/projects/double-progression-web/privacy/`, nasadzuje sa **len** cez `./sync.sh --privacy`.
 
-Aktualizácia: `./sync.sh` skopíruje súbory zo zdroja `~/projects/double-progression-web` (do 9. 11. 2026 bol v repe `skilltree`), potom commit a push.
+Aktualizácia: `./sync.sh -n` (náhľad zmien) → `./sync.sh` (build zdroja a kopírovanie sem) → `git diff` → commit → push.
+`CNAME`, `.nojekyll`, `README.md` a `sync.sh` patria len tomuto repu, sync ich nemení. Starý dizajn (`~/projects/double-progression-web/stranka/`) je v histórii gitu (posledný commit pred 3. 12. 2026).
